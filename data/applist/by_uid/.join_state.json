@@ -1,0 +1,14 @@
+{
+  "status": "done",
+  "signatures": {
+    "usage": "mex_17_withdraw_appdata_user_profile20260413.csv:13151074:1776220351000000000",
+    "label": "Mexico_applist_label_new .csv:622881:1776306351000000000"
+  },
+  "usage_file": "mex_17_withdraw_appdata_user_profile20260413.csv",
+  "label_file": "Mexico_applist_label_new .csv",
+  "row_count": 112559,
+  "matched_rows": 112291,
+  "uid_count": 1000,
+  "skipped_rows": 268,
+  "finished_at": "2026-04-18T12:35:20.961360+00:00"
+}

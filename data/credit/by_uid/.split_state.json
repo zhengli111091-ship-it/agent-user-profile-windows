@@ -1,0 +1,11 @@
+{
+  "mex17_withdraw_cdcdata_user_profile20260413.csv:1186191:1776321108000000000|user_uuid": {
+    "status": "done",
+    "source_file": "mex17_withdraw_cdcdata_user_profile20260413.csv",
+    "uid_column": "user_uuid",
+    "row_count": 1000,
+    "uid_count": 1000,
+    "skipped_rows": 0,
+    "finished_at": "2026-04-18T18:03:09.340553+00:00"
+  }
+}

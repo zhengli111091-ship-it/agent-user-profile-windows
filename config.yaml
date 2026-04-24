@@ -1,0 +1,12 @@
+app:
+  name: User Profile Multi-Agent API
+  version: 0.2.0
+
+runtime:
+  data_source: local
+  model_mode: mock
+  model_name: mock-rule-model
+  prompt_dir: app/prompts
+  data_dir: data
+  output_dir: outputs
+

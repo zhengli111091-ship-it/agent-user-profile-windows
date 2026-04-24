@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+outputs/
+outputs/pycache/
+app/__pycache__/
+*.csv
+key.json

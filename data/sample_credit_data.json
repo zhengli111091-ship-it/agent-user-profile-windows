@@ -1,0 +1,20 @@
+[
+  {
+    "uid": "user_001",
+    "credit_score_band": "A",
+    "repayment_status": "stable",
+    "risk_level": "low"
+  },
+  {
+    "uid": "user_002",
+    "credit_score_band": "B",
+    "repayment_status": "normal",
+    "risk_level": "medium"
+  },
+  {
+    "uid": "user_003",
+    "credit_score_band": "C",
+    "repayment_status": "watchlist",
+    "risk_level": "high"
+  }
+]
